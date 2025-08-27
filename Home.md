@@ -17,7 +17,7 @@
     - [Диаграмма последовательности](./Диаграмма_последовательности.md)
 - [**REST API (Swagger)**](./REST_API.md)
 - [**Развертывание**](./Развертывание.md)
-- [**Трекер задач**](https://github.com/users/<username>/projects/3)
+- [**Трекер задач**](https://github.com/users/lNasralnikl/projects/3/views/1)
 
 ---
 
