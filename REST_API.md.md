@@ -31,7 +31,7 @@ http://localhost:8080
 ### Служебные эндпоинты
 
 - **POST /management/clear-caches** — очистить все кэши сервиса
-- **GET /management/info** — информация о сервисе (имя и версия)
+- **GET /management/info** — информация о сервисе (наименование и версия)
 
 ---
 
